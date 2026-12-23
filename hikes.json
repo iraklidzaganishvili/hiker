@@ -4,9 +4,7 @@
     "name": "Budčice - Bohdaneč - Budčice",
     "distance": 14.61,
     "difficulty": 6,
-    "hikers": [
-      "Vojta"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -1564,9 +1562,7 @@
     "name": "Rataje - Divišov - Šternberk",
     "distance": 20.96,
     "difficulty": 6,
-    "hikers": [
-      "Vojta"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -2732,9 +2728,7 @@
     "name": "Týniště - Malešov - Kutná Hora",
     "distance": 20.98,
     "difficulty": 6,
-    "hikers": [
-      "Vojta"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -4228,10 +4222,7 @@
     "name": "ასურეთი-კიკეთი",
     "distance": 13.23,
     "difficulty": 5,
-    "hikers": [
-      "Vojta",
-      "Barja"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -4989,14 +4980,7 @@
     "name": "ახალდაბა-???",
     "distance": 10.41,
     "difficulty": 10,
-    "hikers": [
-      "Irakli",
-      "Vojta",
-      "Barja",
-      "Niko",
-      "Kukha",
-      "Tarash"
-    ],
+    "hikers": [],
     "notes": "COOKED",
     "route": {
       "type": "LineString",
@@ -5658,13 +5642,7 @@
     "name": "დიდგორი - ჭილის ტბა - სოფ_ დიღომი",
     "distance": 16.06,
     "difficulty": 6,
-    "hikers": [
-      "Vojta",
-      "Anežka",
-      "Kukha",
-      "Maghala",
-      "Maghaladaddy"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -6670,11 +6648,7 @@
     "name": "ზანავი - ზემო ნუნისი - ქვიშხეთი",
     "distance": 20.88,
     "difficulty": 8,
-    "hikers": [
-      "Vojta",
-      "Niko",
-      "Niko2"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -8276,12 +8250,7 @@
     "name": "თამარღელე-ჭიჩოს_უღ_-ჩიჭო",
     "distance": 32.13,
     "difficulty": 10,
-    "hikers": [
-      "Vojta",
-      "Irakli",
-      "Kukha",
-      "Dato"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -10419,13 +10388,7 @@
     "name": "კიკეთი-კაბენი-კოჯორი",
     "distance": 15.46,
     "difficulty": 6,
-    "hikers": [
-      "Vojta",
-      "Irakli",
-      "Mancho",
-      "Keti",
-      "Saba"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -11531,11 +11494,7 @@
     "name": "კოჯორი-ჩანჩქერები-კოჯორი",
     "distance": 7.34,
     "difficulty": 7,
-    "hikers": [
-      "Vojta - 2",
-      "Maghala",
-      "Shurik"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -12189,11 +12148,7 @@
     "name": "ლაგოდეხი-შავი კლდეების ტბა-ლაგოდეხი",
     "distance": 41.91,
     "difficulty": 10,
-    "hikers": [
-      "Vojta",
-      "Irakli",
-      "Tarash"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -15331,10 +15286,7 @@
     "name": "ნინოხევის ჩანჩქერი",
     "distance": 7.58,
     "difficulty": 6,
-    "hikers": [
-      "Vojta",
-      "Tarash"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -15860,9 +15812,7 @@
     "name": "რუსთაველის მეტრო - წავკისი",
     "distance": 9.47,
     "difficulty": 5,
-    "hikers": [
-      "Vojta"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -16476,22 +16426,7 @@
     "name": "საგურამო - ზედაზენი - გლდანი",
     "distance": 20.18,
     "difficulty": 8,
-    "hikers": [
-      "Vojta - 4",
-      "Irakli - 3",
-      "Dato - 2",
-      "Maghala",
-      "Barja",
-      "Kukha - 2",
-      "Shurik",
-      "Mancho",
-      "Saba",
-      "Iva",
-      "Nanuka",
-      "Tarash",
-      "Mari",
-      "Anežka"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -17777,11 +17712,7 @@
     "name": "სოფ_დიდგორი-წოდორეთი",
     "distance": 17.51,
     "difficulty": 7,
-    "hikers": [
-      "Vojta",
-      "Kukha",
-      "Barja"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -19067,11 +18998,7 @@
     "name": "ფარცხისი-კიკეთი",
     "distance": 20.56,
     "difficulty": 8,
-    "hikers": [
-      "Vojta",
-      "Irakli",
-      "Anežka"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -20477,11 +20404,7 @@
     "name": "ჩარგალი-ქედი-ჩარგალი",
     "distance": 23.47,
     "difficulty": 9,
-    "hikers": [
-      "Vojta",
-      "Irakli",
-      "Kukha"
-    ],
+    "hikers": [],
     "notes": "ez had a nice wine break",
     "route": {
       "type": "LineString",
@@ -22115,12 +22038,7 @@
     "name": "ძეგვი-კარსანი",
     "distance": 15.24,
     "difficulty": 6,
-    "hikers": [
-      "Kukha",
-      "Niko",
-      "Mdzinara",
-      "Vojta"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -23214,12 +23132,7 @@
     "name": "ვაკის პარკი - კუს ტბა - უძო - კოჯორი",
     "distance": 10.57,
     "difficulty": 5,
-    "hikers": [
-      "Vojta - 2",
-      "Irakli - 2",
-      "Kukha - 3",
-      "Liza"
-    ],
+    "hikers": [],
     "notes": "სიმიჩკა",
     "route": {
       "type": "LineString",
@@ -23449,12 +23362,7 @@
     "name": "ასურეთი-კაბენის მონასტერი-კოჯორი",
     "distance": 11.37,
     "difficulty": 6,
-    "hikers": [
-      "Vojta",
-      "Irakli",
-      "Dato",
-      "Kukha"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -23664,13 +23572,8 @@
     "name": "ასურეთი-კოჯორი-კუს ტბა-ვაკის პარკი",
     "distance": 21.87,
     "difficulty": 9,
-    "hikers": [
-      "Irakli",
-      "Vojta",
-      "Kukha",
-      "Niko"
-    ],
-    "notes": "ухты бляяяя",
+    "hikers": [],
+    "notes": null,
     "route": {
       "type": "LineString",
       "coordinates": [
@@ -24003,11 +23906,7 @@
     "name": "სოფ.დიდგორი-ძველი ვეძისი-ლისის ტბა",
     "distance": 12.24,
     "difficulty": 6,
-    "hikers": [
-      "Irakli",
-      "Vojta",
-      "Anežka"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -24261,11 +24160,7 @@
     "name": "სამადლო-ახალდაბა-ვერე-საბურთალო",
     "distance": 8.48,
     "difficulty": 4,
-    "hikers": [
-      "Irakli",
-      "Vojta",
-      "Niko"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -24555,13 +24450,7 @@
     "name": "კარსანი-ჭილის ტბა-მუხათგვერდის სასაფლაო",
     "distance": 11.27,
     "difficulty": 6,
-    "hikers": [
-      "Irakli",
-      "Vojta",
-      "Dato",
-      "Ioane",
-      "Barja"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -24855,11 +24744,7 @@
     "name": "არმაზი-ჭილის ტბა-მუხათგვერდის სასაფლაო",
     "distance": 8.98,
     "difficulty": 7,
-    "hikers": [
-      "Irakli",
-      "Vojta",
-      "Shurik"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -25149,16 +25034,7 @@
     "name": "ციხედიდის ხეობა-მარტაზის ხეობა-სოფ.არმაზი",
     "distance": 8.81,
     "difficulty": 7,
-    "hikers": [
-      "Irakli",
-      "Maghala",
-      "Vojta",
-      "Dato",
-      "Kukha",
-      "Niko",
-      "Liza",
-      "Barja"
-    ],
+    "hikers": [],
     "notes": "\"სარეაბილიტაციო ლაშქრობა\"",
     "route": {
       "type": "LineString",
@@ -25444,11 +25320,7 @@
     "name": "წეროვანი-სხალტბა-შიო მღვიმე-ძეგვი",
     "distance": 20.5,
     "difficulty": 7,
-    "hikers": [
-      "Irakli",
-      "Vojta",
-      "Tarash"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -25986,12 +25858,7 @@
     "name": "ნორიო-მარტყოფის მონასტერი-გლდანი",
     "distance": 18.62,
     "difficulty": 6,
-    "hikers": [
-      "Irakli",
-      "Vojta",
-      "Barja",
-      "Gio"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -26297,13 +26164,7 @@
     "name": "რკონი-ლული-ატენი",
     "distance": 32.88,
     "difficulty": 8,
-    "hikers": [
-      "Irakli",
-      "Vojta",
-      "Barja",
-      "Kukha",
-      "Dato"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -27009,12 +26870,7 @@
     "name": "ჩაჩუბეთი-რკონი-გოსტიბე-ჩაჩუბეთი",
     "distance": 27.52,
     "difficulty": 7,
-    "hikers": [
-      "Irakli",
-      "Vojta",
-      "Kukha",
-      "Shurik"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -27420,12 +27276,7 @@
     "name": "ჩოლმანი-კლდეკარი-მანგლისი",
     "distance": 30.19,
     "difficulty": 7,
-    "hikers": [
-      "Irakli",
-      "Niko",
-      "Vojta",
-      "Dato"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -27831,11 +27682,7 @@
     "name": "ნორიო-მარტყოფის მონასტერი-თიანეთის ტრასა",
     "distance": 15.94,
     "difficulty": 6,
-    "hikers": [
-      "Irakli",
-      "Vojta",
-      "Niko"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -28149,15 +27996,7 @@
     "name": "ერტისი - კიკეთი",
     "distance": 12.63,
     "difficulty": 6,
-    "hikers": [
-      "Irakli",
-      "Vojta",
-      "Kukha",
-      "Niko",
-      "Maghala",
-      "Liza",
-      "Barja"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -29187,18 +29026,7 @@
     "name": "samshvldis-qalaqi-kanioni-khidi_2026-03-07",
     "distance": 12.67,
     "difficulty": 7,
-    "hikers": [
-      "Vojta",
-      "Kukha",
-      "Mari",
-      "Mancho",
-      "Keti",
-      "Mate",
-      "Megi",
-      "Ilia",
-      "Saba",
-      "Sali"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -30176,10 +30004,7 @@
     "name": "tbilisi-sea-mishas-tunnels-gldani_2026-02-22",
     "distance": 11.13,
     "difficulty": 4,
-    "hikers": [
-      "Vojta",
-      "Shurik"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -30581,12 +30406,7 @@
     "name": "tskneti-napetvrevi-agaraki_2026-02-04",
     "distance": 14.85,
     "difficulty": 7,
-    "hikers": [
-      "Vojta",
-      "Kukha",
-      "Niko",
-      "Tarash"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -31632,14 +31452,7 @@
     "name": "კარსანი-მთა ქართლი-ჭილის ტბა-თელოვანი (1)",
     "distance": 14.61,
     "difficulty": 6,
-    "hikers": [
-      "Vojta",
-      "Mancho",
-      "Mari",
-      "Mate",
-      "Taso",
-      "Megi"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -32865,14 +32678,7 @@
     "name": "სამშვილდე - ძეძვები - სამშვილდე",
     "distance": 3.85,
     "difficulty": 8,
-    "hikers": [
-      "Vojta",
-      "Irakli",
-      "Anežka",
-      "VojtaXL",
-      "VojtaBabu",
-      "Kukha"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -33018,13 +32824,7 @@
     "name": "წოდორეთი-ლისის ტბა",
     "distance": 12.21,
     "difficulty": 5,
-    "hikers": [
-      "Vojta",
-      "Mate",
-      "Kukha",
-      "Taso",
-      "Anežka"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -33602,21 +33402,7 @@
     "name": "ბაგები-წავკისის ტბა-რუსთაველი",
     "distance": 12.21,
     "difficulty": 5,
-    "hikers": [
-      "Vojta",
-      "Kukha",
-      "Mancho",
-      "Mate",
-      "Keti",
-      "Mari",
-      "Maro",
-      "Saba",
-      "Iva",
-      "Tata",
-      "Bendu",
-      "Ali",
-      "Maghala"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",
@@ -34398,19 +34184,7 @@
     "name": "ბეთანიის დასახლება - ბეთანიის მონასტერი",
     "distance": 3.64,
     "difficulty": 5,
-    "hikers": [
-      "Vojta",
-      "Mancho",
-      "Saba",
-      "Bendu",
-      "Iva",
-      "Anežka",
-      "Taso",
-      "Mate",
-      "Keti",
-      "Keso",
-      "Ninutsa"
-    ],
+    "hikers": [],
     "notes": null,
     "route": {
       "type": "LineString",

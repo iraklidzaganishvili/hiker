@@ -23552,7 +23552,7 @@
     "name": "ასურეთი-კოჯორი-კუს ტბა-ვაკის პარკი",
     "distance": 21.87,
     "difficulty": 9,
-    "notes": "ухты бляяяя",
+    "notes": null,
     "route": {
       "type": "LineString",
       "coordinates": [
